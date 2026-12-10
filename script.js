@@ -467,15 +467,38 @@ document.addEventListener("DOMContentLoaded", () => {
         aviso.innerHTML = ES_INGLES ? `
             <p class="aviso-titulo">🎁 Taking one home?</p>
             <p>Order your board for the holidays</p>
+            <div class="aviso-fotos">
+                <figure><img src="pro_samain.jpg" alt="Samaín" loading="lazy"><figcaption>Samaín</figcaption></figure>
+                <figure><img src="pro_jamon.jpg" alt="Ham" loading="lazy"><figcaption>Ham</figcaption></figure>
+                <figure><img src="pro_cecina.jpg" alt="Cecina" loading="lazy"><figcaption>Cecina</figcaption></figure>
+                <figure><img src="pro_queso.jpg" alt="Cheese" loading="lazy"><figcaption>Cheese</figcaption></figure>
+            </div>
             <a href="tel:+34881125487" class="aviso-boton">📞 Call to order</a>
             <p class="aviso-local">or order here at the bar</p>
         ` : `
             <p class="aviso-titulo">🎁 ¿Te la llevas a casa?</p>
             <p>Encarga tu tabla para estas fiestas</p>
+            <div class="aviso-fotos">
+                <figure><img src="pro_samain.jpg" alt="Samaín" loading="lazy"><figcaption>Samaín</figcaption></figure>
+                <figure><img src="pro_jamon.jpg" alt="Jamón" loading="lazy"><figcaption>Jamón</figcaption></figure>
+                <figure><img src="pro_cecina.jpg" alt="Cecina" loading="lazy"><figcaption>Cecina</figcaption></figure>
+                <figure><img src="pro_queso.jpg" alt="Quesos" loading="lazy"><figcaption>Quesos</figcaption></figure>
+            </div>
             <a href="tel:+34881125487" class="aviso-boton">📞 Llamar para encargar</a>
             <p class="aviso-local">o encarga en el local</p>
         `;
         seccionTablas.appendChild(aviso);
+
+        // Ampliar las fotos con el visor de la galería
+        aviso.querySelectorAll(".aviso-fotos img").forEach(img => {
+            img.addEventListener("click", (e) => {
+                e.stopPropagation();
+                if (modalVisor && imagenAmpliada) {
+                    imagenAmpliada.src = img.src;
+                    modalVisor.classList.remove("hidden");
+                }
+            });
+        });
     }
 
     // ==========================================
