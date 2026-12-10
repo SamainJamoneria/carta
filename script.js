@@ -380,8 +380,8 @@ document.addEventListener("DOMContentLoaded", () => {
         "modo-navidad": {
             icono: "santa.png",
             textos: {
-                es: "Felices Fiestas de parte del equipo de Samaín",
-                en: "Merry Christmas from the Samaín team"
+                es: "¡Feliz Navidad!",
+                en: "¡Merry Christmas!"
             },
             particulas: ["bola_roja.png", "bola_amarilla.png", "bola_azul.png", "bola_roja.png"]
         },
