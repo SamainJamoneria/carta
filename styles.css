@@ -1659,6 +1659,12 @@ body.modo-carnaval #detalle-temporada {
     border-color: rgba(253, 121, 168, 0.4);
 }
 
+body.modo-reyes #detalle-temporada {
+    background: rgba(155, 89, 182, 0.18);
+    color: #f1c75b;
+    border-color: rgba(241, 199, 91, 0.5);
+}
+
 /* Partículas que caen */
 .particula-flotante {
     position: absolute;
