@@ -457,6 +457,28 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     // ==========================================
+    // 7b. AVISO DE ENCARGOS DE TABLAS (Navidad y Reyes: 5 dic - 7 ene)
+    // ==========================================
+    const seccionTablas = document.getElementById("tablas");
+
+    if (seccionTablas && (modoActivo === "modo-navidad" || modoActivo === "modo-reyes")) {
+        const aviso = document.createElement("aside");
+        aviso.className = "aviso-encargos";
+        aviso.innerHTML = ES_INGLES ? `
+            <p class="aviso-titulo">🎁 Taking one home?</p>
+            <p>Order your board for the holidays</p>
+            <a href="tel:+34881125487" class="aviso-boton">📞 Call to order</a>
+            <p class="aviso-local">or order here at the bar</p>
+        ` : `
+            <p class="aviso-titulo">🎁 ¿Te la llevas a casa?</p>
+            <p>Encarga tu tabla para estas fiestas</p>
+            <a href="tel:+34881125487" class="aviso-boton">📞 Llamar para encargar</a>
+            <p class="aviso-local">o encarga en el local</p>
+        `;
+        seccionTablas.appendChild(aviso);
+    }
+
+    // ==========================================
     // 8. FUNCIONES AUXILIARES Y PROTECCIONES
     // ==========================================
     function normalizarTexto(texto) {
