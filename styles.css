@@ -1761,3 +1761,28 @@ body.modo-reyes #detalle-temporada {
     background: var(--color-dorado);
     color: #ffffff;
 }
+
+/* Aviso de encargos de tablas (Navidad y Reyes) */
+.aviso-encargos {
+    margin: 18px auto 0;
+    max-width: 420px;
+    padding: 18px 16px;
+    text-align: center;
+    background: var(--color-tarjeta);
+    color: var(--color-texto);
+    border: 2px dashed var(--color-dorado);
+    border-radius: 14px;
+}
+.aviso-encargos p { margin: 0 0 6px; }
+.aviso-encargos .aviso-titulo { font-size: 1.15rem; font-weight: 800; }
+.aviso-encargos .aviso-boton {
+    display: inline-block;
+    margin: 8px 0;
+    padding: 12px 22px;
+    background: var(--color-principal);
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 999px;
+}
+.aviso-encargos .aviso-local { margin: 0; font-size: 0.9rem; }
