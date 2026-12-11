@@ -36,20 +36,20 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Diccionario oficial de alérgenos
     const mapaAlergenos = {
-        "g": { icono: "🌾", nombre: "Gluten / Contains Gluten" },
-        "l": { icono: "🥛", nombre: "Lácteos / Dairy" },
-        "f": { icono: "🥜", nombre: "Frutos de cáscara / Nuts" },
-        "p": { icono: "🐟", nombre: "Pescado / Fish" },
-        "v": { icono: "🍷", nombre: "Dióxido de azufre y sulfitos / Sulphites" },
-        "cr": { icono: "🦀", nombre: "Crustáceos / Crustaceans" },
-        "h": { icono: "🥚", nombre: "Huevos / Eggs" },
-        "ag": { icono: "🌱", nombre: "Altramuces / Lupins" },
-        "m": { icono: "🦪", nombre: "Moluscos / Molluscs" },
-        "ca": { icono: "🥦", nombre: "Apio / Celery" },
-        "mo": { icono: "🟡", nombre: "Mostaza / Mustard" },
-        "s": { icono: "🫘", nombre: "Soja / Soya" },
-        "se": { icono: "🌾", nombre: "Granos de sésamo / Sesame" },
-        "cac": { icono: "🥜", nombre: "Cacahuetes / Peanuts" }
+        "g": { icono: "gluten.png", nombre: "Gluten / Contains Gluten" },
+        "l": { icono: "diary.png", nombre: "Lácteos / Dairy" },
+        "f": { icono: "frutos.png", nombre: "Frutos de cáscara / Nuts" },
+        "p": { icono: "fish.png", nombre: "Pescado / Fish" },
+        "v": { icono: "sulfites.png", nombre: "Dióxido de azufre y sulfitos / Sulphites" },
+        "cr": { icono: "crust.png", nombre: "Crustáceos / Crustaceans" },
+        "h": { icono: "eggs.png", nombre: "Huevos / Eggs" },
+        "ag": { icono: "lupins.png", nombre: "Altramuces / Lupins" },
+        "m": { icono: "mollusks.png", nombre: "Moluscos / Molluscs" },
+        "ca": { icono: "celery.png", nombre: "Apio / Celery" },
+        "mo": { icono: "mustard.png", nombre: "Mostaza / Mustard" },
+        "s": { icono: "soy.png", nombre: "Soja / Soya" },
+        "se": { icono: "sesame.png", nombre: "Granos de sésamo / Sesame" },
+        "cac": { icono: "peanut.png", nombre: "Cacahuetes / Peanuts" }
     };
 
     if (contenedor && typeof carta !== "undefined" && Array.isArray(carta)) {
@@ -73,7 +73,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         producto.alergenos.forEach(letra => {
                             const data = mapaAlergenos[letra.toLowerCase()];
                             if (data) {
-                                htmlAlergenos += `<span class="badge-alergeno" title="${data.nombre}" style="font-size:14px; background:rgba(0,0,0,0.05); padding:3px 6px; border-radius:6px; cursor:help; display:inline-flex; align-items:center;">${data.icono}</span>`;
+                                htmlAlergenos += `<img src="${data.icono}" alt="${data.nombre}" title="${data.nombre}" class="badge-alergeno" width="26" height="26" loading="lazy" style="width:26px !important; height:26px !important; margin:0 !important; padding:0 !important; border:0; border-radius:50%; box-shadow:none; object-fit:contain; cursor:help;">`;
                             }
                         });
                         htmlAlergenos += `</div>`;
